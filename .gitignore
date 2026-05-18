@@ -19,3 +19,4 @@ _deps/
 Orderbook
 orderbook_tests*.csv
 *.csv
+.cache/
